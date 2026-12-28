@@ -33,7 +33,7 @@ Our work follows two loops of science, connected by a shared set of techniques.
 
 ## Featured Projects
 
-### Discovery loop
+### HAI for Scientific Discovery
 
 - **SciSciGPT: Advancing Human-AI Collaboration in the Science of Science**<br>
   *Nature Computational Science*, 2026 · Featured in *Nature*<br>
@@ -47,7 +47,7 @@ Our work follows two loops of science, connected by a shared set of techniques.
   arXiv, 2026<br>
   [Paper](https://arxiv.org/abs/2608.25770)
 
-### Governance loop
+### HAI for Decision-Making
 
 - **Visualising the impacts of science and science funding with Funding the Frontier**<br>
   *Nature Human Behaviour*, accepted in principle · Featured in *Nature*<br>
@@ -57,7 +57,7 @@ Our work follows two loops of science, connected by a shared set of techniques.
   IEEE VIS 2023 · 🏆 Best Paper Honorable Mention · Featured in *Nature* and *Science*<br>
   [Project Page](https://kellogg-cssi.github.io/InnovationInsights/) · [Online System](https://innovationinsights.org) · [Talk](https://www.youtube.com/watch?v=YxSExcb6vAQ) · [Nature News](https://www.nature.com/articles/d41586-024-02081-6) · [Science News](https://www.science.org/content/article/ai-enters-grant-game-picking-winners)
 
-### Human–AI collaboration techniques
+### Human–Agent Collaboration
 
 - **Parallax: Addressing Grounding Asymmetry in Human-Agent Collaboration Across Conversation and Applications**<br>
   ACM CHI 2027<br>
